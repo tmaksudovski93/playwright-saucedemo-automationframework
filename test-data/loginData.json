@@ -1,0 +1,26 @@
+{
+  "validUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalidUser": {
+    "username": "invaliduser",
+    "password": "wrongpassword"
+  },
+  "nullUsername": {
+    "username": "",
+    "password": "secret_sauce"
+  },
+  "nullPassword": {
+    "username": "standard_user",
+    "password": ""
+  },
+  "nullCredentials": {
+    "username": "",
+    "password": ""
+  },
+  "lockedOutUser": {
+    "username": "locked_out_user",
+    "password": "secret_sauce"
+  }
+}
