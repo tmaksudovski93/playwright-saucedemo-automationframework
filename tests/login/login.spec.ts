@@ -1,7 +1,7 @@
 import { test } from '@playwright/test';
 test.use({ headless: false });
 import { LoginPage } from '../../pages/LoginPage';
-import rawloginData from '../../test-data/loginData.json' assert { type: 'json' };
+import rawloginData from '../../test-data/loginData.json' with { type: 'json' };
 
 interface UserData {
     username: string;

@@ -3,7 +3,7 @@ test.use({ headless: false });
 import { LoginPage } from '../../pages/LoginPage';
 import { ProductsPage } from '../../pages/ProductsPage';
 import { CartPage } from '../../pages/CartPage';
-import rawloginData from '../../test-data/loginData.json' assert { type: 'json' };
+import rawloginData from '../../test-data/loginData.json' with { type: 'json' };
 import { products } from '../../data/products';
 
 test.describe('Cart Tests', () => {

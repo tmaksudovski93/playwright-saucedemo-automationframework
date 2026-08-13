@@ -4,7 +4,7 @@ import { LoginPage } from '../../pages/LoginPage';
 import { ProductsPage } from '../../pages/ProductsPage';
 import { ProductDetailsPage } from '../../pages/ProductDetailsPage';
 import { products } from '../../data/products';
-import rawLoginData from '../../test-data/loginData.json' assert { type: 'json' };
+import rawLoginData from '../../test-data/loginData.json' with { type: 'json' };
 import { NavigationPage } from '../../pages/NavigationPage';
 import { CartPage } from '../../pages/CartPage';
 import { CheckoutYourInformationPage } from '../../pages/CheckoutYourInformationPage';
